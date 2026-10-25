@@ -7,3 +7,9 @@ Structured research notes, reusable Python building blocks, and reproducible exp
 - `notes/` — Structured markdown notes (`rag/`, `agents/`, `security/`, `edge_ai/`)
 - `src/lab/` — Zero-dependency Python primitives
 - `tests/` — Pytest verification suite
+
+## Quick Start
+
+```bash
+PYTHONPATH=src pytest -v
+```
